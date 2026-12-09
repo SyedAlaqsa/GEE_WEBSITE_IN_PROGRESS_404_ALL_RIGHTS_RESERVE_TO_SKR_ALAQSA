@@ -1,0 +1,122 @@
+.prt-kpi-grid {
+  margin-top: 2rem;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+@media (min-width: 640px) {
+  .prt-kpi-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.prt-kpi-span-2 {
+  grid-column: span 2;
+}
+
+@media (min-width: 640px) {
+  .prt-kpi-span-2 {
+    grid-column: span 1;
+  }
+}
+
+.prt-filter-bar {
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+@media (min-width: 1024px) {
+  .prt-filter-bar {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+.prt-pill-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  padding: 0.35rem;
+  border-radius: 1.15rem;
+  border: 1px solid var(--nos-border);
+  background: var(--nos-surface-alt);
+}
+
+.prt-pill-btn {
+  min-height: 2.3rem;
+  border-radius: 9999px;
+  padding: 0.35rem 0.85rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: var(--nos-text-secondary);
+  white-space: nowrap;
+  transition: all 0.2s ease;
+}
+
+.prt-pill-btn.is-active {
+  background: var(--nos-pill-active-bg);
+  color: var(--nos-pill-active-text);
+}
+
+.prt-grid-3 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .prt-grid-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .prt-grid-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.prt-logo-stage {
+  display: flex;
+  aspect-ratio: 16 / 9;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 1rem;
+  border: 1px solid var(--nos-border);
+  background: #ffffff;
+  padding: 1rem;
+}
+
+.prt-logo-stage img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.nos-card:hover .prt-logo-stage img {
+  transform: scale(1.05);
+}
+
+.prt-form-grid {
+  margin-top: 1.5rem;
+  display: grid;
+  gap: 1.25rem;
+}
+
+@media (min-width: 640px) {
+  .prt-form-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .prt-col-full {
+    grid-column: 1 / -1;
+  }
+}
